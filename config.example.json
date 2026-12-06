@@ -1,0 +1,28 @@
+{
+  "_说明": "复制本文件为 config.json 后填写。config.json 含密钥，绝不提交/打包进公开产物。也可以不落盘：用环境变量 ZL_LLM_KEY / ZL_LLM_URL / ZL_LLM_MODEL 注入，Key 完全留在工程目录之外（优先级最高）。",
+  "llm": {
+    "provider": "通义千问 Qwen",
+    "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "models_url": "https://dashscope.aliyuncs.com/compatible-mode/v1/models",
+    "model": "qwen-turbo",
+    "key": ""
+  },
+  "_各厂商地址参考": {
+    "DeepSeek": "https://api.deepseek.com/v1/chat/completions",
+    "智谱GLM": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+    "Kimi": "https://api.moonshot.cn/v1/chat/completions",
+    "硅基流动": "https://api.siliconflow.cn/v1/chat/completions",
+    "Groq": "https://api.groq.com/openai/v1/chat/completions",
+    "本地Ollama": "http://127.0.0.1:11434/v1/chat/completions"
+  },
+  "zhihu": {
+    "_说明": "拿到知乎数据开放平台授权后填 endpoint + token（= Access Secret）。服务端自动附带 X-Request-Timestamp 秒级时间戳头；/api/hotlist 自动从 sample 切换为 official，前端与技能代码无需改动。",
+    "endpoint": "https://api.zhihu.com/api/v1/content/hot_list",
+    "token": "",
+    "cache_ttl": 300,
+    "_headers": "如文档要求额外请求头，填对象，如 {\"X-App-Id\": \"xxx\"}"
+  },
+  "server": {
+    "port": 8765
+  }
+}
